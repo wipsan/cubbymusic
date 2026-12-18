@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 100" fill="#141414" role="img" aria-label="DeLorean">
+  <title>DeLorean</title>
+  <g id="d">
+    <path d="M0 0 H54 C78 0 86 16 86 34 V66 C86 84 78 100 54 100 H0 V58 H46 V42 H0 Z"/>
+  </g>
+  <g id="e1" transform="translate(102)">
+    <path d="M0 0 H68 V22 H22 V39 H68 V61 H22 V78 H68 V100 H0 Z"/>
+  </g>
+  <g id="l" transform="translate(210)">
+    <path d="M0 0 H22 V78 H62 V100 H0 Z"/>
+  </g>
+  <g id="o" transform="translate(288)">
+    <path fill-rule="evenodd" d="M30 0 H56 C76 0 86 14 86 32 V68 C86 86 76 100 56 100 H30 C10 100 0 86 0 68 V32 C0 14 10 0 30 0 Z M32 22 H54 C64 22 64 32 64 38 V62 C64 70 64 78 54 78 H32 C22 78 22 70 22 62 V38 C22 32 22 22 32 22 Z"/>
+  </g>
+  <g id="r" transform="translate(390)">
+    <path d="M0 0 H24 V100 H0 Z"/>
+    <path fill-rule="evenodd" d="M18 0 H48 C70 0 76 14 76 28 C76 44 66 54 46 54 H18 Z M24 16 H42 C54 16 58 22 58 28 C58 36 52 40 40 40 H24 Z"/>
+    <path d="M20 48 L50 52 L78 100 L52 100 L18 60 Z"/>
+  </g>
+  <g id="e2" transform="translate(484)">
+    <path d="M0 0 H68 V22 H22 V39 H68 V61 H22 V78 H68 V100 H0 Z"/>
+  </g>
+  <g id="a" transform="translate(568)">
+    <path fill-rule="evenodd" d="M32 0 L48 0 L80 100 L58 100 L51 76 L29 76 L22 100 L0 100 Z M37 24 L43 24 L53 58 L27 58 Z"/>
+  </g>
+  <g id="n" transform="translate(664)">
+    <path d="M0 0 H24 V54 L54 0 H78 V100 H54 V46 L24 100 H0 Z"/>
+  </g>
+</svg>
