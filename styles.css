@@ -14,7 +14,7 @@ body {
   min-height: 100%;
   margin: 0;
   color: #333;
-  background: #fff;
+  background: #0e0e0e;
   font-family: "Open Sans", Arial, sans-serif;
   font-size: 14px;
   line-height: 20px;
@@ -53,12 +53,20 @@ h3 {
   align-items: center;
   justify-content: space-between;
   width: 100%;
-  padding-bottom: 40px;
-  background-image: url("assets/hero-banner.webp");
-  background-position: 50%;
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
+  padding-bottom: 72px;
+  background-color: #0e0e0e;
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0) 58%,
+      rgba(0, 0, 0, 0.2) 74%,
+      rgba(0, 0, 0, 0.48) 88%,
+      rgba(8, 8, 8, 0.7) 100%
+    ),
+    url("assets/hero-banner.webp");
+  background-position: center, center;
+  background-size: cover, cover;
+  background-repeat: no-repeat, no-repeat;
 }
 
 .hero-title-wrap {
@@ -253,7 +261,6 @@ h3 {
   background-position: 0 0;
   background-size: auto;
   background-repeat: repeat;
-  border-bottom: 1px solid #e4ebf3;
   padding: 80px 0;
 }
 
@@ -366,12 +373,8 @@ h3 {
 /* Video */
 
 .video-section {
-  background-image: url("assets/video-backdrop.webp");
-  background-position: 50%;
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-  padding: 60px 0;
+  background-color: #0e0e0e;
+  padding: 72px 0 80px;
 }
 
 .video-frame {
@@ -398,7 +401,6 @@ h3 {
   justify-content: center;
   min-height: 90vh;
   padding: 64px 30px;
-  border-bottom: 1px solid #e4ebf3;
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
     url("assets/footer-photo.webp");
@@ -430,22 +432,10 @@ a:focus-visible {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .hero,
-  .video-section {
-    background-attachment: scroll;
-  }
-
   .hero-button,
   .social-link,
   .stream-link {
     transition: none;
-  }
-}
-
-@media (hover: none) {
-  .hero,
-  .video-section {
-    background-attachment: scroll;
   }
 }
 
@@ -456,7 +446,6 @@ a:focus-visible {
 
   .hero {
     height: auto;
-    padding-bottom: 40px;
   }
 
   .music {
@@ -551,7 +540,6 @@ a:focus-visible {
 @media screen and (max-width: 479px) {
   .hero {
     min-height: 800px;
-    background-attachment: scroll;
   }
 
   .hero-title-wrap {
